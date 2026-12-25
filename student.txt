@@ -1,0 +1,4 @@
+student marks
+name:punya
+usn:4GW25CS020
+department:CSE
